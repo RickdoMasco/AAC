@@ -1,3 +1,13 @@
+# Diagrammi e approfondimenti (Riccardo Mascotto)
+
+Documentazione redatta durante il tirocinio in FBK.
+
+* [Class diagram dell'autenticazione](./06-Diagrams/auth-class-diagram.md)
+* Login interno: [flowchart](./06-Diagrams/internal-diagrams/internal-authentication-flowchart.md) · [sequence diagram](./06-Diagrams/internal-diagrams/internal-authentication-sequence-diagram.md)
+* Registrazione interna: [flowchart](./06-Diagrams/internal-diagrams/internal-registration-flowchart.md) · [sequence diagram](./06-Diagrams/internal-diagrams/internal-registration-sequence-diagram.md)
+* OpenID Connect: [flowchart](./06-Diagrams/oidc-diagrams/oidc-auth-flowchart.md) · [sequence diagram](./06-Diagrams/oidc-diagrams/oidc-auth-sequence-diagram.md)
+* [Autenticazione a più fattori: proof of concept](./07-Mfa/MFA_POC.md)
+
 # Developers documentation
 
 This doc covers the usage of AAC for developing third party applications which leverage AAC for authentication and authorization of both users and clients.
